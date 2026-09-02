@@ -127,6 +127,11 @@ strong { font-weight: 600; color: var(--ink); }
 }
 .cap { margin-top: 10px; font: 400 0.875rem/1.5 system-ui, sans-serif; color: var(--meta); }
 
+/* block-03 transition to /dictate (turn 14): claim -> proof -> door */
+.go { margin-top: 20px; border-top: 1px solid var(--rule); padding-top: 20px; }
+.go-line { font: 400 1.5rem/1.35 system-ui, sans-serif; letter-spacing: -.015em; color: var(--ink); }
+.go-sub { margin-top: 10px; font: 400 0.875rem/1.5 system-ui, sans-serif; color: var(--meta); }
+
 /* ---------- background strip (home) ---------- */
 
 .bg-strip { padding-block: 56px 64px; }
@@ -222,9 +227,12 @@ strong { font-weight: 600; color: var(--ink); }
     margin-bottom: 0; line-height: 1.7;
   }
   .blocks .col > div > figure, .blocks .col > div > .wc-fig,
-  .feature > figure, .feature > .shots,
+  .feature > figure, .feature > .shots, .blocks .col > div > .go,
   .closing .col > .hair { grid-column: 1 / -1; }
   .blocks .col > div > figure, .feature > figure, .feature > .shots { margin-top: 32px; }
+  .go { margin-top: 24px; padding-top: 24px; }
+  .go-line { font-size: 1.75rem; }
+  .go > * { max-width: 700px; margin-left: 270px; }
 
   body, .row { font-size: 1.1875rem; line-height: 1.6; }
   h1 { font-size: 3.25rem; line-height: 1.08; letter-spacing: -.024em; }
@@ -278,6 +286,7 @@ strong { font-weight: 600; color: var(--ink); }
   .subhead { font-size: 1.1875rem; }
   h2 { font-size: 1.3125rem; letter-spacing: -.01em; }
   .privacy .privacy-display { font-size: 1.75rem; }
+  .go-line { font-size: 1.3125rem; }
   .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; padding: 0; }
   .row { font-size: 1rem; line-height: 1.55; padding: 14px 0; }
   .rows { margin-top: 16px; }
