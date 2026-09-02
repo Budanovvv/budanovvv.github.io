@@ -77,11 +77,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .nav-brand { display: inline-flex; align-items: baseline; gap: 8px; }
 .nav-vb { font: 600 1.0625rem/1 system-ui, sans-serif; letter-spacing: -.06em; color: var(--ink); }
 .nav-word { font: 600 0.875rem/1 system-ui, sans-serif; color: var(--ink); }
-.nav-links { display: inline-flex; align-items: baseline; gap: 10px; font: 400 0.875rem/1 system-ui, sans-serif; }
+.nav-links { display: inline-flex; align-items: center; gap: 12px; font: 400 0.875rem/1 system-ui, sans-serif; }
 .nav-links a { text-decoration: none; }
 .nav-links a:hover { text-decoration: underline; color: var(--accent); }
-.nav-here { display: inline-flex; align-items: center; gap: 7px; font: 600 0.875rem/1 system-ui, sans-serif; color: var(--ink); }
-.nav-back { font: 400 0.875rem/1 system-ui, sans-serif; }
+.ext { font-size: .8em; color: var(--sep); }
+.nav-here { display: inline-flex; align-items: center; gap: 7px; font: 600 0.875rem/1 system-ui, sans-serif; color: var(--ink); border-bottom: 2px solid var(--accent); padding-bottom: 5px; }
+.nav-home { display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; }
+.nav-arrow { font: 400 0.875rem/1 system-ui, sans-serif; color: var(--meta); }
+.nav-word-link { text-decoration: underline; text-decoration-color: var(--sep); text-underline-offset: 3px; transition: text-decoration-color 120ms linear; }
+.nav-home:hover .nav-word-link { text-decoration-color: var(--accent); }
 
 /* ---------- shared type ---------- */
 
