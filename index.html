@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Valentyn Budanov — AI Solutions Architect</title>
+<meta name="description" content="Co-Founder &amp; CTO of WholeCall, a live voice AI platform serving 200+ business clients — and the evaluation systems that decide what ships.">
+<link rel="canonical" href="https://budanov.us/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="Valentyn Budanov — AI Solutions Architect">
+<meta property="og:description" content="Builds and operates production conversational AI, and the evaluation systems that decide what ships. Co-Founder &amp; CTO of WholeCall.">
+<meta property="og:image" content="https://budanov.us/og/og-home.png">
+<meta property="og:url" content="https://budanov.us/">
+<meta property="og:type" content="website">
+<meta property="og:image:alt" content="Valentyn Budanov — AI Solutions Architect · Production Applied AI Systems · Orchestration &amp; Evaluation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111214">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Valentyn Budanov","jobTitle":"AI Solutions Architect","url":"https://budanov.us/","email":"mailto:hello@budanov.us","sameAs":["https://github.com/Budanovvv","https://linkedin.com/in/valentynbudanov","https://wholecall.ai"]}
+</script>
+</head>
+<body>
+
+<header class="section nav">
+  <div class="col">
+    <span class="nav-brand"><span class="nav-vb">VB</span><span class="nav-word">budanov.us</span></span>
+    <nav aria-label="Site" class="nav-links"><a href="https://wholecall.ai">WholeCall</a><span class="sep">·</span><a href="/dictate/">Dictate</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="section hero">
+    <div class="col">
+      <h1>Valentyn Budanov</h1>
+      <p class="subhead">AI Solutions Architect · Production Applied AI Systems · Orchestration &amp; Evaluation</p>
+      <p>Builds and operates production conversational AI, and the evaluation systems that decide what ships. Co-Founder &amp; CTO of <a href="https://wholecall.ai">WholeCall</a>, a live voice AI platform serving 200+ business clients.</p>
+      <div class="hero-meta">
+        <span>Colorado Springs, CO</span><span class="sep">·</span>
+        <span>Remote</span><span class="nowrap"><span class="sep">·</span> <a href="https://github.com/Budanovvv">GitHub</a></span><span class="nowrap"><span class="sep">·</span> <a href="https://linkedin.com/in/valentynbudanov">LinkedIn</a></span><span class="nowrap"><span class="sep">·</span> <a href="mailto:hello@budanov.us">hello@budanov.us</a></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="section"><div class="col hair"></div></div>
+
+  <section class="section blocks">
+    <div class="col">
+
+      <div>
+        <div class="index">01</div>
+        <h2>Production voice AI at scale.</h2>
+        <p>Designed and built WholeCall's stage-based orchestration core and its evaluation platform, and led the ~7-engineer team around them.</p>
+        <div class="rows">
+          <div class="row"><span class="nowrap"><strong>200+</strong> business clients</span> <span class="sep">·</span> <span class="nowrap"><strong>260+</strong> assistant configurations</span> <span class="sep">·</span> <span class="nowrap"><strong>60+</strong> concurrent live calls</span> <span class="sep">·</span> <span class="nowrap"><strong>11</strong> production languages</span></div>
+          <div class="row">Self-service configuration cut client onboarding from ~10 minutes to ~90 seconds</div>
+          <div class="row">Built the OpenAI Realtime and Deepgram Agent v2 voice integrations; declined LangChain/LangGraph because deterministic voice workflows needed custom stage-based orchestration</div>
+          <div class="row">Three MCP servers (<strong>73 tools</strong>) behind refusal-gated tool access</div>
+          <div class="row">Built the access control and audit logging used in the platform's ISO 27001 certification</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="index">02</div>
+        <h2>Evaluation as an engineering discipline.</h2>
+        <p>Deterministic, configuration-aware checks do most of the judging; a bounded LLM layer classifies only what code can't.</p>
+        <div class="rows">
+          <div class="row">An LLM-simulated caller runs the real assistant through a <strong>56</strong>-scenario library; every fix replays the baseline's exact scenario-and-seed tuples, scored as pass rates with 95% confidence intervals</div>
+          <div class="row">The LLM judge is validated against <strong>37</strong> hand-labeled calls: floors of 80% agreement and 90% test-retest. After a model migration failed the floors, reports print NOT COMPUTED where judge numbers would be</div>
+          <div class="row">Fixes are judged on the canary's own traffic, and each diagnosis must survive an adversarial pass that tries to refute it. Below a minimum of live calls, the pattern is not closed</div>
+          <div class="row">A failure-attribution cascade localizes each production failure to one of <strong>seven</strong> places in the stack: prompt text, stage routing, function calls, stage config, base prompt, input, or the backend</div>
+          <div class="row">Co-author, "Multi-Agent Virtual Game Environments," a university monograph on AI evaluation methodology and multi-agent systems (2025, ISBN 978-617-8181-56-7)</div>
+        </div>
+        <!-- Owner-provided stage capture, cropped to the calls table: no phone numbers, no KPI
+             cards, demo personas only (sanitization pass 2026-09-01). A Retina recapture can
+             replace this file 1:1 for extra sharpness. -->
+        <figure class="wc-fig">
+          <div class="shot shot-169 shot-wc">
+            <img src="/img/shot-wholecall-report.webp" width="1023" height="575" alt="WholeCall's reporting view: an evaluation report with a verdict beside every call." loading="lazy" decoding="async">
+          </div>
+          <figcaption class="cap">WholeCall's reporting view · demo data.</figcaption>
+        </figure>
+
+      </div>
+
+      <div>
+        <div class="index">03</div>
+        <h2>Ships code you can run.</h2>
+        <p class="mb28">Dictate is an open-source macOS dictation app built solo end to end: on-device Whisper via Core ML, <strong>25</strong> notarized releases in eight weeks, <strong>387</strong> tests, and a release script that refuses to publish anything unnotarized or built from a dirty tree. <a href="/dictate/">Download it and see</a>.</p>
+        <figure class="shot shot-169">
+          <img class="crop-hud" src="/img/shot-02-text-inserted.webp" srcset="/img/shot-02-text-inserted.webp 800w, /img/shot-02-text-inserted@2x.webp 2560w" sizes="(min-width: 1600px) 1240px, (min-width: 641px) 640px, calc(100vw - 40px)" width="800" height="500" alt="Dictate a second after release, a green check on the panel, 34 words inserted into Mail." loading="lazy" decoding="async">
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section"><div class="col hair"></div></div>
+
+  <section class="section bg-strip">
+    <div class="col">
+      <h2 class="label">Background</h2>
+      <p class="story">In 2021, my young son and I wired up our own <span class="nowrap">J.A.R.V.I.S.</span>, Iron Man's talking computer. A button, speech recognition, <span class="nowrap">GPT-3</span>, a synthetic voice — and my son was holding a conversation with a machine.</p>
+      <div>
+        <div class="timeline-label">Before WholeCall:</div>
+        <div class="timeline">
+          <div class="row"><b>QA Lead → Acting CTO</b> <span class="sep">·</span> regulated London fintech (SWIFT/SEPA payment flows)</div>
+          <div class="row"><b>QA Automation Lead</b> <span class="sep">·</span> fintech payment products, Kyiv</div>
+          <div class="row"><b>Master's</b> <span class="sep">·</span> Kyiv National Economics University</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section closing">
+    <div class="col">
+      <div class="hair"></div>
+      <p class="closing-line">Write me: <a href="mailto:hello@budanov.us">hello@budanov.us</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="section footer">
+  <div class="col">
+    <a href="mailto:hello@budanov.us">hello@budanov.us</a><span class="nowrap"><span class="sep">·</span> <a href="https://github.com/Budanovvv">GitHub</a></span><span class="nowrap"><span class="sep">·</span> <a href="https://linkedin.com/in/valentynbudanov">LinkedIn</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
