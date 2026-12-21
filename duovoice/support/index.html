@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>DuoVoice Support</title>
+<meta name="description" content="Help for DuoVoice, the real-time Russian–English voice translator for iPhone: setup, your OpenAI API key, AirPods, microphone, lock-screen use, troubleshooting and FAQ.">
+<link rel="canonical" href="https://budanov.us/duovoice/support/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="DuoVoice Support">
+<meta property="og:description" content="Setup, your OpenAI API key, AirPods, troubleshooting and FAQ for DuoVoice.">
+<meta property="og:url" content="https://budanov.us/duovoice/support/">
+<meta property="og:type" content="website">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111214">
+</head>
+<body>
+
+<header class="section nav">
+  <div class="col">
+    <a class="nav-home" href="/"><span class="nav-arrow">←</span><span class="nav-vb">VB</span><span class="nav-word nav-word-link">budanov.us</span></a>
+    <nav aria-label="Site" class="nav-links"><a href="/dictate/">Dictate</a><span class="sep">/</span><a href="/duovoice/">DuoVoice</a><span class="sep">/</span><a href="https://wholecall.ai" target="_blank" rel="noopener" title="wholecall.ai — opens in a new tab">WholeCall<span class="ext"> ↗</span></a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="section d-hero">
+    <div class="col">
+      <h1>DuoVoice Support</h1>
+      <p class="subhead">Real-time voice translation for iPhone and AirPods.</p>
+      <p>DuoVoice translates spoken conversations between Russian and English in real time. Choose a translation direction, put on your AirPods or use the iPhone speaker, and listen in your preferred language. It uses your own OpenAI API key.</p>
+      <div class="cta-stack">
+        <a class="cta" href="mailto:hello@budanov.us?subject=DuoVoice%20support&amp;body=iPhone%20model%3A%0AiOS%20version%3A%0ADuoVoice%20version%3A%0AWhat%20happened%3A%0A%0A(Please%20do%20not%20include%20your%20OpenAI%20API%20key.)">Contact Support</a>
+        <div class="cta-note">Email: <a href="mailto:hello@budanov.us">hello@budanov.us</a> · English or Russian · Best-effort support from an independent developer; response times aren't guaranteed.</div>
+      </div>
+      <p class="note"><strong>Never send your OpenAI API key to support</strong> — not by email, not in a screenshot. Support never needs it. If you shared it by mistake, revoke it in your OpenAI account and create a new one.</p>
+      <nav aria-label="DuoVoice" class="subnav"><a href="/duovoice/">Overview</a><span class="sep">·</span><span aria-current="page">Support</span><span class="sep">·</span><a href="/duovoice/privacy/">Privacy Policy</a></nav>
+    </div>
+  </section>
+
+  <div class="section"><div class="col hair"></div></div>
+
+  <article class="section doc">
+    <div class="col">
+
+      <h2 id="first-launch">First launch</h2>
+      <ol>
+        <li>Install DuoVoice on an iPhone running iOS 26.2 or later.</li>
+        <li>Open the app and allow microphone access when iOS asks — translation can't work without it.</li>
+        <li>Confirm that everyone agrees to send audio to OpenAI for translation (Settings → Privacy). DuoVoice asks for this each time you open the app.</li>
+        <li>Add your personal OpenAI API key in Settings → Personal Use (see below).</li>
+        <li>Choose a translation direction, choose where to listen, and start translating.</li>
+      </ol>
+      <p>Before you start, make sure everyone whose speech will be translated agrees to it.</p>
+
+      <h2 id="api-key">Using your own OpenAI API key</h2>
+      <p>DuoVoice is free; translation runs on your own OpenAI account, and OpenAI bills you for API usage according to your account and its pricing.</p>
+      <ol>
+        <li>Sign in at <a href="https://platform.openai.com/">platform.openai.com</a>, make sure your account has billing set up and access to the required API, and create an API key.</li>
+        <li>Copy the key and paste it into DuoVoice: Settings → Personal Use. When it's stored, Settings shows “API key saved on this iPhone”.</li>
+        <li>The key is stored on your iPhone in Apple Keychain and sent only to OpenAI to authenticate your requests.</li>
+      </ol>
+      <p>Tip: set a usage limit in your OpenAI account if you want to cap spending.</p>
+
+      <h2 id="direction">Choosing the translation direction</h2>
+      <p>Pick <strong>Russian → English</strong> or <strong>English → Russian</strong>. Translation is one-way: DuoVoice translates speech in the source language into the target language and does not automatically translate the other way. To translate in the opposite direction, switch the direction.</p>
+
+      <h2 id="airpods">Connecting AirPods</h2>
+      <ol>
+        <li>Connect your AirPods to your iPhone as usual (Settings → Bluetooth, or open the case near the iPhone).</li>
+        <li>In DuoVoice, choose AirPods for playback. Translated speech plays in your AirPods.</li>
+        <li>No AirPods? Choose the iPhone speaker instead — AirPods are optional.</li>
+      </ol>
+
+      <h2 id="microphone">Choosing the microphone</h2>
+      <p>In AirPods mode, choose the microphone in Settings → Audio Settings → Microphone: the <strong>AirPods microphone</strong> or the <strong>iPhone microphone</strong>. If the person you're translating is hard to hear, try the other one.</p>
+
+      <h2 id="locked">Translating with the screen locked</h2>
+      <ol>
+        <li>Use AirPods mode and start translation.</li>
+        <li>Lock your iPhone and put it in your pocket — translation continues in the background.</li>
+        <li>The Live Activity on the Lock Screen and in the Dynamic Island shows the translation status and language direction (never what was said).</li>
+        <li>To stop sending audio, tap pause in the Live Activity, or open DuoVoice and tap Pause.</li>
+      </ol>
+
+      <h2 id="remove-key">Removing your API key</h2>
+      <p>Open Settings → Personal Use in DuoVoice and remove the API key. It is deleted from Keychain on this iPhone. To make sure the key can't be used anywhere, also revoke it in your OpenAI account.</p>
+
+      <h2 id="history">Clearing history</h2>
+      <p>Original and translated transcripts are kept temporarily in the app's memory, never on a DuoVoice server. To remove them, open Settings → Conversation and tap Clear Conversation.</p>
+
+      <h2 id="mic-access">Turning off microphone access</h2>
+      <p>Open iOS <strong>Settings → Privacy &amp; Security → Microphone</strong> and turn off DuoVoice. You can also withdraw consent to send audio to OpenAI: turn off the switch in DuoVoice → Settings → Privacy. Pausing translation stops audio transmission immediately.</p>
+
+      <h2 id="troubleshooting">Fixing connection problems</h2>
+      <ul>
+        <li><strong>Check the internet connection.</strong> DuoVoice needs Wi-Fi or cellular data; translation does not run offline.</li>
+        <li><strong>Check your API key.</strong> Make sure it was pasted completely, has not been revoked, and has access to the required API.</li>
+        <li><strong>Check your OpenAI billing.</strong> Requests fail if your account has no credit or has reached its usage limit.</li>
+        <li><strong>Give it a moment.</strong> With “Reconnect automatically” on (Settings → Translation), DuoVoice reconnects after short network drops. If it doesn't recover, pause and resume translation.</li>
+        <li><strong>No sound?</strong> Check the playback choice (AirPods or iPhone speaker), the volume, and that your AirPods are connected.</li>
+        <li><strong>Not hearing the speaker?</strong> Try the other microphone in AirPods mode, or move the iPhone closer.</li>
+        <li><strong>Check Settings → Diagnostics.</strong> It shows the connection state and whether Bluetooth audio is active.</li>
+        <li><strong>Still stuck?</strong> Force-quit and reopen the app, make sure iOS and DuoVoice are up to date, then <a href="mailto:hello@budanov.us?subject=DuoVoice%20support">contact support</a> with your iPhone model, iOS version, app version and what happened.</li>
+      </ul>
+
+      <h2 id="accuracy">About AI translation accuracy</h2>
+      <p class="note">Translations are produced by AI and can be wrong, incomplete or delayed — especially with noise, overlapping speakers, accents, names, numbers and specialized terms. Don't rely on DuoVoice alone for medical, legal, financial, safety-critical or emergency situations; use a qualified interpreter there. DuoVoice is provided “as is”; you are responsible for how you use translations and for API costs on your OpenAI account.</p>
+
+      <h2 id="faq">FAQ</h2>
+      <dl class="faq">
+        <dt>Is DuoVoice free?</dt>
+        <dd>Yes, the app is free to download. Translation uses your own OpenAI API key, and OpenAI bills API usage to your account.</dd>
+        <dt>Why do I need my own OpenAI API key?</dt>
+        <dd>DuoVoice has no server of its own. Your iPhone talks to OpenAI directly with your key, so you control the account and its spending.</dd>
+        <dt>Do I need a DuoVoice account?</dt>
+        <dd>No.</dd>
+        <dt>Which languages are supported?</dt>
+        <dd>Russian to English and English to Russian. The app interface is available in English and Russian.</dd>
+        <dt>Does it translate both people automatically?</dt>
+        <dd>No. Translation is one-way, in the direction you choose. Switch the direction to translate the other way.</dd>
+        <dt>Do I need AirPods?</dt>
+        <dd>No. AirPods are optional; you can listen through the iPhone speaker.</dd>
+        <dt>Does it work offline?</dt>
+        <dd>No. Speech recognition and translation run on OpenAI's service and need an internet connection.</dd>
+        <dt>Does it work with the screen locked?</dt>
+        <dd>Yes, in AirPods mode translation continues in the background with the screen locked.</dd>
+        <dt>Where is my audio sent? Is it stored?</dt>
+        <dd>Audio goes directly from your iPhone to OpenAI over an encrypted connection. DuoVoice keeps no server-side copy. OpenAI handles data under its own terms and retention policies — see the <a href="/duovoice/privacy/">Privacy Policy</a>.</dd>
+        <dt>Which iPhones are supported?</dt>
+        <dd>Any iPhone running iOS 26.2 or later.</dd>
+      </dl>
+
+
+    </div>
+  </article>
+</main>
+
+<footer class="section footer d-footer">
+  <div class="col">
+    <a href="/duovoice/">DuoVoice</a><span class="nowrap"><span class="sep">·</span> <a href="/duovoice/privacy/">Privacy Policy</a></span><span class="nowrap"><span class="sep">·</span> <a href="mailto:hello@budanov.us">hello@budanov.us</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

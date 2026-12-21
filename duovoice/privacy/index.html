@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>DuoVoice Privacy Policy</title>
+<meta name="description" content="How DuoVoice handles microphone audio, your OpenAI API key, transcripts and diagnostics. No DuoVoice account, no ads, no analytics SDKs.">
+<link rel="canonical" href="https://budanov.us/duovoice/privacy/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="DuoVoice Privacy Policy">
+<meta property="og:description" content="How DuoVoice handles microphone audio, your OpenAI API key, transcripts and diagnostics.">
+<meta property="og:url" content="https://budanov.us/duovoice/privacy/">
+<meta property="og:type" content="article">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111214">
+</head>
+<body>
+
+<header class="section nav">
+  <div class="col">
+    <a class="nav-home" href="/"><span class="nav-arrow">←</span><span class="nav-vb">VB</span><span class="nav-word nav-word-link">budanov.us</span></a>
+    <nav aria-label="Site" class="nav-links"><a href="/dictate/">Dictate</a><span class="sep">/</span><a href="/duovoice/">DuoVoice</a><span class="sep">/</span><a href="https://wholecall.ai" target="_blank" rel="noopener" title="wholecall.ai — opens in a new tab">WholeCall<span class="ext"> ↗</span></a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="section d-hero">
+    <div class="col">
+      <h1>DuoVoice Privacy Policy</h1>
+      <p class="cta-note">Effective and published: December 21, 2026 · Last updated: December 21, 2026</p>
+      <nav aria-label="DuoVoice" class="subnav"><a href="/duovoice/">Overview</a><span class="sep">·</span><a href="/duovoice/support/">Support</a><span class="sep">·</span><span aria-current="page">Privacy Policy</span></nav>
+    </div>
+  </section>
+
+  <div class="section"><div class="col hair"></div></div>
+
+  <article class="section doc">
+    <div class="col">
+
+      <p>This policy explains how the DuoVoice iPhone app (“DuoVoice”, “the app”) handles information. DuoVoice is developed and published by Valentyn Budanov (“the developer”, “we”). Contact: <a href="mailto:hello@budanov.us">hello@budanov.us</a>.</p>
+      <p class="note">In short: DuoVoice has no account and no server of its own. To translate, the app sends your microphone audio and your own OpenAI API key directly from your iPhone to OpenAI. OpenAI processes that data under the agreement between you and OpenAI. The developer does not receive your audio, transcripts or API key.</p>
+
+      <h2 id="information">Information We Process</h2>
+      <p>DuoVoice does not require a DuoVoice account and does not ask for your name, email address or phone number. While you use the app, the following information is processed:</p>
+      <ul>
+        <li><strong>Microphone audio</strong> — captured while translation is running, and sent to OpenAI for speech recognition and translation (see below).</li>
+        <li><strong>Translated audio and text</strong> — the original and translated transcripts and the translated speech returned by OpenAI, kept temporarily in the app's memory.</li>
+        <li><strong>Your OpenAI API key</strong> — stored on your iPhone in Apple Keychain and sent to OpenAI to authenticate your requests.</li>
+        <li><strong>App preferences</strong> — such as translation direction, audio output, microphone choice, interface language and text size, stored locally on your iPhone.</li>
+        <li><strong>Technical diagnostic logs</strong> — such as connection status, audio routing information and performance metrics.</li>
+        <li><strong>Emails you send us</strong> — if you contact support, we receive your email address and whatever you choose to include in the message.</li>
+      </ul>
+      <p>DuoVoice does not use advertising SDKs, third-party analytics SDKs or advertising tracking, and does not track you across other companies' apps or websites. The developer does not sell personal data.</p>
+
+      <h2 id="microphone">Microphone and Audio Processing</h2>
+      <p>DuoVoice needs microphone access to translate speech. While translation is running, audio from the selected microphone (the iPhone microphone or, in AirPods mode, the AirPods microphone if you choose it) is transmitted directly from your iPhone to OpenAI through an encrypted network connection for speech recognition and translation.</p>
+      <p>Translation is not performed entirely on your device: it requires an internet connection and OpenAI's service.</p>
+      <p>The microphone picks up whatever is audible around you. The transmitted audio may therefore include nearby conversations, other people's voices and background sounds. You can stop audio transmission at any time by pausing translation.</p>
+
+      <h2 id="third-party-ai">Third-Party AI Services</h2>
+      <p>DuoVoice uses OpenAI, a third-party AI service provider, to recognize and translate speech. Before translating, DuoVoice asks you to confirm that everyone agrees to send audio to OpenAI for translation, and asks again each time you open the app. The data sent to OpenAI consists of your microphone audio, the request parameters needed for translation (such as the language direction) and your API key for authentication.</p>
+      <p>Because you use your own API key, these requests are made under your own OpenAI account, and OpenAI processes the transmitted data according to its terms and data retention policies that apply to your account. The developer has no access to your OpenAI account or to data OpenAI holds about your requests. According to OpenAI's published documentation at the time of writing:</p>
+      <ul>
+        <li>data sent to the OpenAI API is not used to train OpenAI models unless the account holder opts in to share data;</li>
+        <li>OpenAI may retain API data in abuse-monitoring logs for up to 30 days, and longer where required by law;</li>
+        <li>OpenAI's consumer Privacy Policy does not govern API data, which is covered by OpenAI's customer agreements.</li>
+      </ul>
+      <p>OpenAI may change its policies, and retention can differ for your account. Do not assume that audio is never stored by OpenAI. Please review OpenAI's current documents: <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a>, <a href="https://developers.openai.com/api/docs/guides/your-data">Data controls in the OpenAI platform</a>, and the terms of your OpenAI account.</p>
+
+      <h2 id="api-key">API Key Security</h2>
+      <ul>
+        <li>Your OpenAI API key is stored locally on your iPhone using Apple Keychain.</li>
+        <li>The key is transmitted only to OpenAI, over an encrypted connection, to authenticate your requests. It is not sent to the developer.</li>
+        <li>The app does not intentionally write your API key to diagnostic logs.</li>
+        <li>You can remove your API key at any time in the app's settings. You can also revoke the key in your OpenAI account.</li>
+        <li>Never send your API key to anyone, including DuoVoice support — support never needs it.</li>
+      </ul>
+      <p>API usage is billed to your OpenAI account by OpenAI. Anyone who obtains your key could use it at your expense, so keep it private.</p>
+
+      <h2 id="local-storage">Local Data Storage</h2>
+      <ul>
+        <li><strong>Conversation history</strong> (transcripts and replay audio) is stored temporarily in the app's memory. It is not written to a server, and the developer does not maintain any server-side database of conversations. You can clear it at any time with Settings → Conversation → Clear Conversation.</li>
+        <li><strong>Preferences</strong> are stored locally on your iPhone.</li>
+        <li><strong>API key</strong> is stored in Apple Keychain on your iPhone.</li>
+        <li><strong>Clipboard</strong>: if you copy text, it is placed on the iOS system clipboard, where other apps you use may be able to read it, as with any copied text.</li>
+        <li><strong>Live Activities</strong> on the Lock Screen and in the Dynamic Island display translation status and language direction only — never conversation content.</li>
+      </ul>
+      <p>Your device backups and iCloud Keychain behave according to your Apple settings and Apple's own policies.</p>
+
+      <h2 id="retention">Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>Conversation history</strong> is kept only in app memory until you clear it, and is not kept on any developer server.</li>
+        <li><strong>API key</strong> stays in Keychain until you remove it in the app's settings. Deleting the app may not immediately remove Keychain items on every iOS version; remove the key in the app first if you want to be sure, or revoke it in your OpenAI account.</li>
+        <li><strong>Preferences</strong> are removed when you delete the app.</li>
+        <li><strong>Data sent to OpenAI</strong> is retained by OpenAI according to its policies and your account settings (see Third-Party AI Services). Requests to OpenAI about that data should be made to OpenAI.</li>
+        <li><strong>Diagnostic logs</strong> contain technical information only (connection status, audio routing, performance metrics) and are used for troubleshooting. If you send diagnostic details to support, they are used only to look into your request.</li>
+        <li><strong>Support emails</strong> are used only to reply to you. You can request deletion of your correspondence at <a href="mailto:hello@budanov.us">hello@budanov.us</a>.</li>
+      </ul>
+
+      <h2 id="background">Background Audio Processing</h2>
+      <p>Translation can continue in the background, including when the iPhone screen is locked in AirPods mode. While it runs in the background, the app keeps capturing microphone audio and sending it to OpenAI, iOS shows that the microphone is in use, and a Live Activity shows that translation is active. To stop it, pause translation in the app or with the pause button in the Live Activity.</p>
+
+      <h2 id="consent">User Consent and Permissions</h2>
+      <ul>
+        <li><strong>Consent of others.</strong> You must obtain consent from all participants before starting translation. Laws on recording or transmitting conversations differ by place; you are responsible for complying with those that apply to you.</li>
+        <li><strong>Consent to third-party AI processing.</strong> Audio is sent to OpenAI only after you confirm, in Settings → Privacy, that everyone agrees to send audio to OpenAI for translation. Turn that switch off to withdraw consent; translation is unavailable until you confirm again.</li>
+        <li><strong>Microphone permission.</strong> You can revoke microphone access at any time in iOS Settings → Privacy &amp; Security → Microphone → DuoVoice (or Settings → Apps → DuoVoice).</li>
+        <li><strong>Pausing.</strong> Pausing translation stops audio transmission.</li>
+      </ul>
+
+      <h2 id="children">Children's Privacy</h2>
+      <p>DuoVoice is not directed to children under 13 (or the minimum age required in your country), and the developer does not knowingly collect personal information from children. Using the app requires an OpenAI API key, which is subject to OpenAI's terms, including its age requirements. If you believe a child has sent us personal information, contact <a href="mailto:hello@budanov.us">hello@budanov.us</a> to request its deletion.</p>
+
+      <h2 id="security">Data Security</h2>
+      <p>DuoVoice uses encrypted network connections to OpenAI, stores your API key in Apple Keychain, keeps conversation history in memory rather than on a server, and avoids logging API keys and conversation content. No method of transmission or storage is completely secure, and we cannot guarantee absolute security. Keep your iPhone protected with a passcode and your API key private. DuoVoice is provided “as is”: you are responsible for the API key you use, the costs on your OpenAI account, and how you use the app and its translations.</p>
+
+      <h2 id="changes">Changes to This Policy</h2>
+      <p>We may update this policy when the app or the services it relies on change. The current version is published at this address with its “Last updated” date; please check it from time to time.</p>
+
+      <h2 id="contact">Contact Information</h2>
+      <p>Valentyn Budanov, developer of DuoVoice<br>Email: <a href="mailto:hello@budanov.us">hello@budanov.us</a><br>Support: <a href="/duovoice/support/">budanov.us/duovoice/support</a></p>
+
+
+    </div>
+  </article>
+</main>
+
+<footer class="section footer d-footer">
+  <div class="col">
+    <a href="/duovoice/">DuoVoice</a><span class="nowrap"><span class="sep">·</span> <a href="/duovoice/support/">Support</a></span><span class="nowrap"><span class="sep">·</span> <a href="mailto:hello@budanov.us">hello@budanov.us</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
