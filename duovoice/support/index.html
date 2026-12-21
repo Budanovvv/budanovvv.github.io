@@ -104,12 +104,19 @@
         <li><strong>Give it a moment.</strong> With “Reconnect automatically” on (Settings → Translation), DuoVoice reconnects after short network drops. If it doesn't recover, pause and resume translation.</li>
         <li><strong>No sound?</strong> Check the playback choice (AirPods or iPhone speaker), the volume, and that your AirPods are connected.</li>
         <li><strong>Not hearing the speaker?</strong> Try the other microphone in AirPods mode, or move the iPhone closer.</li>
-        <li><strong>Check Settings → Diagnostics.</strong> It shows the connection state and whether Bluetooth audio is active.</li>
+        <li><strong>Check Settings → Diagnostics.</strong> It shows the connection state and whether Bluetooth audio is active. This information stays on your iPhone.</li>
         <li><strong>Still stuck?</strong> Force-quit and reopen the app, make sure iOS and DuoVoice are up to date, then <a href="mailto:hello@budanov.us?subject=DuoVoice%20support">contact support</a> with your iPhone model, iOS version, app version and what happened.</li>
       </ul>
 
       <h2 id="accuracy">About AI translation accuracy</h2>
-      <p class="note">Translations are produced by AI and can be wrong, incomplete or delayed — especially with noise, overlapping speakers, accents, names, numbers and specialized terms. Don't rely on DuoVoice alone for medical, legal, financial, safety-critical or emergency situations; use a qualified interpreter there. DuoVoice is provided “as is”; you are responsible for how you use translations and for API costs on your OpenAI account.</p>
+      <p class="note">Translations are produced by AI and can be wrong, incomplete or delayed — especially with noise, overlapping speakers, accents, names, numbers and specialized terms. Don't rely on DuoVoice alone for medical, legal, financial, safety-critical or emergency situations; use a qualified interpreter there.</p>
+
+      <h2 id="recording">Recording and consent</h2>
+      <p>Get the agreement of everyone whose speech will be translated before you start. Laws on recording or transmitting conversations differ by state, and some require every participant's consent. Don't use DuoVoice where that is prohibited or where someone hasn't agreed.</p>
+
+      <h2 id="terms">Terms</h2>
+      <p>DuoVoice is licensed under Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard Licensed Application End User License Agreement</a>, which includes its warranty disclaimer and limitation of liability. Charges for API usage are between you and OpenAI under your OpenAI account. How your data is handled is described in the <a href="/duovoice/privacy/">Privacy Policy</a>.</p>
+      <p class="cta-note">OpenAI is a trademark of OpenAI. Apple, iPhone, AirPods and Dynamic Island are trademarks of Apple Inc. DuoVoice is an independent app and is not affiliated with, sponsored or endorsed by OpenAI or Apple.</p>
 
       <h2 id="faq">FAQ</h2>
       <dl class="faq">
@@ -131,6 +138,10 @@
         <dd>Yes, in AirPods mode translation continues in the background with the screen locked.</dd>
         <dt>Where is my audio sent? Is it stored?</dt>
         <dd>Audio goes directly from your iPhone to OpenAI over an encrypted connection. DuoVoice keeps no server-side copy. OpenAI handles data under its own terms and retention policies — see the <a href="/duovoice/privacy/">Privacy Policy</a>.</dd>
+        <dt>Can the developer see my conversations?</dt>
+        <dd>No. Audio, transcripts and your API key never reach the developer. Conversation history stays in the app's memory on your iPhone until you clear it.</dd>
+        <dt>Does DuoVoice identify who is speaking?</dt>
+        <dd>No. It does not create voiceprints or identify speakers; it only recognizes and translates speech.</dd>
         <dt>Which iPhones are supported?</dt>
         <dd>Any iPhone running iOS 26.2 or later.</dd>
       </dl>
