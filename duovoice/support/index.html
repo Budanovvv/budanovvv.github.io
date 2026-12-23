@@ -51,11 +51,11 @@
       <ol>
         <li>Install DuoVoice on an iPhone running iOS 26.2 or later.</li>
         <li>Open the app and allow microphone access when iOS asks — translation can't work without it.</li>
-        <li>Confirm that everyone agrees to send audio to OpenAI for translation (Settings → Privacy). DuoVoice asks for this each time you open the app.</li>
+        <li>Before your first translation, open Settings → Privacy and enable “Everyone agrees to send audio to OpenAI for translation”. Starting with version 1.2 (build 12), your preference is saved on your device until you turn it off; earlier versions ask for it each time you open the app.</li>
         <li>Add your personal OpenAI API key in Settings → Personal Use (see below).</li>
         <li>Choose a translation direction, choose where to listen, and start translating.</li>
       </ol>
-      <p>Before you start, make sure everyone whose speech will be translated agrees to it.</p>
+      <p>Always obtain consent from everyone participating in the conversation before starting translation.</p>
 
       <h2 id="api-key">Using your own OpenAI API key</h2>
       <p>DuoVoice is free; translation runs on your own OpenAI account, and OpenAI bills you for API usage according to your account and its pricing.</p>
@@ -94,7 +94,7 @@
       <p>Original and translated transcripts are kept temporarily in the app's memory, never on a DuoVoice server. To remove them, open Settings → Conversation and tap Clear Conversation.</p>
 
       <h2 id="mic-access">Turning off microphone access</h2>
-      <p>Open iOS <strong>Settings → Privacy &amp; Security → Microphone</strong> and turn off DuoVoice. You can also withdraw consent to send audio to OpenAI: turn off the switch in DuoVoice → Settings → Privacy. Pausing translation stops audio transmission immediately.</p>
+      <p>Open iOS <strong>Settings → Privacy &amp; Security → Microphone</strong> and turn off DuoVoice. You can also withdraw consent to send audio to OpenAI: turn off the switch in DuoVoice → Settings → Privacy, which immediately stops active translation. Pausing translation stops audio transmission immediately.</p>
 
       <h2 id="troubleshooting">Fixing connection problems</h2>
       <ul>
@@ -135,7 +135,13 @@
         <dt>Does it work offline?</dt>
         <dd>No. Speech recognition and translation run on OpenAI's service and need an internet connection.</dd>
         <dt>Does it work with the screen locked?</dt>
-        <dd>Yes, in AirPods mode translation continues in the background with the screen locked.</dd>
+        <dd>Yes. In AirPods mode, an active translation session continues while your iPhone is locked. You can pause translation using the Lock Screen controls.</dd>
+        <dt>Do I need to confirm consent every time I open DuoVoice?</dt>
+        <dd>No. Starting with version 1.2 (build 12), your preference is saved locally on your device until you turn it off. You are still responsible for obtaining consent from all participants before each conversation. Earlier versions require confirmation on each launch.</dd>
+        <dt>How do I revoke my consent?</dt>
+        <dd>Open Settings → Privacy and turn off “Everyone agrees to send audio to OpenAI for translation”. This immediately stops active translation and prevents new translation sessions until you enable it again.</dd>
+        <dt>Does DuoVoice automatically listen when I open the app?</dt>
+        <dd>No. Saving your consent preference does not automatically start translation. You must start a translation session yourself.</dd>
         <dt>Where is my audio sent? Is it stored?</dt>
         <dd>Audio goes directly from your iPhone to OpenAI over an encrypted connection. DuoVoice keeps no server-side copy. OpenAI handles data under its own terms and retention policies — see the <a href="/duovoice/privacy/">Privacy Policy</a>.</dd>
         <dt>Can the developer see my conversations?</dt>

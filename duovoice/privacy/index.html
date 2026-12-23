@@ -31,7 +31,7 @@
   <section class="section d-hero">
     <div class="col">
       <h1>DuoVoice Privacy Policy</h1>
-      <p class="cta-note">Effective and published: December 21, 2026 · Last updated: December 21, 2026</p>
+      <p class="cta-note">Effective and published: December 21, 2026 · Last updated: December 22, 2026</p>
       <nav aria-label="DuoVoice" class="subnav"><a href="/duovoice/">Overview</a><span class="sep">·</span><a href="/duovoice/support/">Support</a><span class="sep">·</span><span aria-current="page">Privacy Policy</span></nav>
     </div>
   </section>
@@ -69,7 +69,7 @@
       <p>The microphone picks up whatever is audible around you. The transmitted audio may therefore include nearby conversations, other people's voices and background sounds. You can stop audio transmission at any time by pausing translation.</p>
 
       <h2 id="third-party-ai">Third-Party AI Services</h2>
-      <p>DuoVoice uses OpenAI, a third-party AI service provider, to recognize and translate speech. Before translating, DuoVoice asks you to confirm that everyone agrees to send audio to OpenAI for translation, and asks again each time you open the app. The data sent to OpenAI consists of your microphone audio, the request parameters needed for translation (such as the language direction) and your API key for authentication.</p>
+      <p>DuoVoice uses OpenAI, a third-party AI service provider, to recognize and translate speech. Before translating, you must enable audio transmission to OpenAI in Settings → Privacy (see <a href="#audio-consent">Audio Transmission and Consent</a>). The data sent to OpenAI consists of your microphone audio, the request parameters needed for translation (such as the language direction) and your API key for authentication.</p>
       <p>Because you use your own API key, these requests are made under your own OpenAI account, and OpenAI processes the data under the terms and data retention policies that apply to your account. OpenAI is an independent company; the developer does not control how OpenAI processes data and has no access to your OpenAI account or to data OpenAI holds about your requests. According to OpenAI's published documentation as of December 2026:</p>
       <ul>
         <li>data sent to the OpenAI API is not used to train OpenAI models unless the account holder opts in to share data;</li>
@@ -111,10 +111,19 @@
       <h2 id="background">Background Audio Processing</h2>
       <p>Translation can continue in the background, including when the iPhone screen is locked in AirPods mode. While it runs in the background, the app keeps capturing microphone audio and sending it to OpenAI, iOS shows that the microphone is in use, and a Live Activity shows that translation is active. To stop it, pause translation in the app or with the pause button in the Live Activity.</p>
 
+      <h2 id="audio-consent">Audio Transmission and Consent</h2>
+      <p>Before using translation, you must enable audio transmission to OpenAI in Settings → Privacy.</p>
+      <p>Starting with DuoVoice 1.2 (build 12), this preference is stored locally on your device and remains enabled until you manually turn it off. Earlier versions require confirmation each time the app is launched.</p>
+      <p>You are responsible for informing all participants that their speech may be transmitted to OpenAI for translation and obtaining their consent before each conversation. If participants change or anyone withdraws their consent, you must stop translation.</p>
+      <p>Saving this preference does not automatically activate the microphone or start translation when you open the app.</p>
+      <p>While translation is active, microphone audio is transmitted directly to OpenAI through an encrypted connection. Translation may continue when the app is in the background or the device is locked.</p>
+      <p>You can pause translation at any time to stop transmitting audio. You can also revoke your saved permission at any time by turning off the consent switch in Settings → Privacy. Doing so immediately stops active translation.</p>
+      <p>The saved consent preference is stored locally on your device and is not transmitted to the developer.</p>
+
       <h2 id="consent">User Consent and Permissions</h2>
       <ul>
         <li><strong>Consent of others.</strong> You must obtain consent from all participants before starting translation. Laws on recording, intercepting or transmitting conversations differ by state and country, and some require the consent of every participant. You are responsible for complying with the laws that apply to you. Do not use DuoVoice where recording or transmitting a conversation is prohibited or where any participant has not agreed.</li>
-        <li><strong>Consent to third-party AI processing.</strong> Audio is sent to OpenAI only after you confirm, in Settings → Privacy, that everyone agrees to send audio to OpenAI for translation. Turn that switch off to withdraw consent; translation is unavailable until you confirm again.</li>
+        <li><strong>Consent to third-party AI processing.</strong> Audio is sent to OpenAI only while the switch “Everyone agrees to send audio to OpenAI for translation” in Settings → Privacy is on. Turning it off immediately stops active translation, and translation is unavailable until you turn it on again. A saved setting does not replace the consent of the people in each new conversation.</li>
         <li><strong>Microphone permission.</strong> You can revoke microphone access at any time in iOS Settings → Privacy &amp; Security → Microphone → DuoVoice.</li>
         <li><strong>Pausing.</strong> Pausing translation stops audio transmission.</li>
       </ul>
